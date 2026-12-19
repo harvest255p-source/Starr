@@ -1,6 +1,0 @@
-from abc import ABC, abstractmethod
-class SMMAdapter(ABC):
-    @abstractmethod
-    async def create_order(self,service_id:str,target:str,quantity:int)->dict: ...
-    @abstractmethod
-    async def get_order(self,provider_order_id:str)->dict: ...
